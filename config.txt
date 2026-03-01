@@ -1,0 +1,2 @@
+com.elmifdali.ext.DaoImplV2
+com.elmifdali.metier.MetierImpl
