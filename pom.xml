@@ -5,7 +5,7 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>com.elmifdali</groupId>
-    <artifactId>GestionDesdepandances-TP01</artifactId>
+    <artifactId>GestionDesDependances-TP1</artifactId>
     <version>1.0-SNAPSHOT</version>
 
     <properties>
@@ -13,26 +13,25 @@
         <maven.compiler.target>21</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
-
+    <dependencyManagement>
     <dependencies>
-        <!-- https://mvnrepository.com/artifact/org.springframework/spring-context -->
         <dependency>
             <groupId>org.springframework</groupId>
             <artifactId>spring-core</artifactId>
-            <version>6.2.3</version>
+            <version>6.2.16</version>
         </dependency>
         <dependency>
             <groupId>org.springframework</groupId>
             <artifactId>spring-context</artifactId>
-            <version>6.2.3</version>
+            <version>6.2.16</version>
+            <scope>compile</scope>
         </dependency>
         <dependency>
             <groupId>org.springframework</groupId>
             <artifactId>spring-beans</artifactId>
-            <version>6.2.3</version>
+            <version>6.2.16</version>
+            <scope>compile</scope>
         </dependency>
-
-
     </dependencies>
-
+    </dependencyManagement>
 </project>

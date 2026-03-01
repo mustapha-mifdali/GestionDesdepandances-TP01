@@ -1,2 +1,2 @@
-com.elmifdali.ext.DaoImplV2
+com.elmifdali.ext.DaoImpl
 com.elmifdali.metier.MetierImpl
